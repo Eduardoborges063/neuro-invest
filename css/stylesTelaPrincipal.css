@@ -1,0 +1,8 @@
+/* linha branca embaixo de "Neuro" no título principal */
+.titulo-neuro {
+    border-bottom: 5px solid #ffffff;
+    padding-bottom: 3px;
+    width: 108%;
+    margin-bottom: 2px;
+    display: block;
+}

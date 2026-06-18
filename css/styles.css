@@ -1,0 +1,31 @@
+/* ============================================================
+   styles.css — complemento ao Tailwind
+   Só contém o que o Tailwind NÃO consegue fazer com classes prontas:
+   gradiente de texto, placeholder colorido, e pseudo-classes de input
+   ============================================================ */
+
+/* gradiente de cinza-escuro pra laranja no texto "Neuro" e "Vest"
+   O Tailwind não tem suporte nativo a background-clip:text, então fica aqui */
+.neuro,
+.vest {
+    background: linear-gradient(90deg, #313131 0%, #d98c2b 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* cor do placeholder dos inputs
+   O Tailwind suporta placeholder com "placeholder:text-[cor]",
+   mas como usamos font-size dinâmico via style inline, é mais simples manter aqui */
+.input-login::placeholder {
+    color: #00000096;
+    font-size: clamp(14px, 1.5vw, 16px);
+}
+
+/* borda ao hover/focus nos inputs
+   O Tailwind tem "hover:border" e "focus:border", mas o valor "1px solid #030303"
+   com espessura de 1px específica fica mais limpo aqui */
+.input-login:hover,
+.input-login:focus {
+    border: 1px solid #030303;
+}

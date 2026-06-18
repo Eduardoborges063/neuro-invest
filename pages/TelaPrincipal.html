@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neuro Invest</title>
+  <link rel="icon" type="image/png" sizes="20x60" href="./images/imagem de uma moeda.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../css/stylesTelaPrincipal.css">
+</head>
+
+<body class="font-sans bg-[#4a4a4a] overflow-hidden flex justify-center items-center">
+
+  <div class="flex w-full h-screen relative">
+
+    <!-- moeda grande no meio da tela -->
+    <div class="absolute z-[2] w-[700px]"
+         style="top: 50%; left: 50%; transform: translate(-50%, -50%);">
+      <img src="../images/imagem de uma moeda.png"
+           alt="Imagem Principal, representando o crescimento financeiro"
+           class="w-full h-auto block">
+    </div>
+
+    <!-- ======================== LADO ESQUERDO ======================== -->
+    <div class="w-1/2 h-full bg-[#313131] relative">
+
+      <!-- logo no canto -->
+      <div class="absolute top-5 left-5 z-[3]">
+        <img src="../images/imagem de uma moeda.png"
+             alt="Logo da Neuro Invest"
+             class="w-full h-auto max-w-[50px]">
+      </div>
+
+      <!-- título Neuro/Vest -->
+      <div class="absolute z-[3]" style="top: 60px; left: 50px; width: 260px;">
+        <h1 class="text-white font-normal leading-[1.1] titulo-neuro"
+            style="font-size: 56px;">Neuro</h1>
+        <h1 class="text-white font-normal leading-[1.1] text-right"
+            style="font-size: 56px;">Vest</h1>
+      </div>
+
+      <!-- caixa "Neuro Invest":
+           margin-left negativo move o bloco INTEIRO (título + parágrafo) pra esquerda.
+           Ajuste esse valor até ficar na posição que quiser:
+           -10px = pouco pra esquerda | -40px = bastante pra esquerda -->
+      <div class="absolute left-0 z-[3] bg-[#4a4a4a]"
+           style="top: 550px; padding: 48px 14px; width: 400px; height: auto;">
+        <h1 class="text-white font-bold mb-3" style="font-size: 30px;">Neuro Invest</h1>
+        <p class="text-[#e0e0e0] leading-snug" style="font-size: 15px;">
+          Bem-vindo à Neuro Invest. Aqui, ou você assume o controle do
+          seu dinheiro… ou continua perdendo ele por aí.
+        </p>
+      </div>
+
+      <!-- barra laranja rodapé -->
+      <div class="absolute bottom-0 left-0 w-full z-[3] flex items-center justify-center"
+           style="height: 35px; background-color: #CE7238; width: 390px; top: 850px;">
+        <span class="text-white text-[24px]" style="margin-left: 370px">
+          <span class="font-bold">Neuro</span>Vest
+        </span>
+      </div>
+
+    </div>
+
+    <!-- ======================== LADO DIREITO ======================== -->
+    <div class="w-1/2 h-full bg-[#5a5a5a] relative">
+
+      <!-- menu hambúrguer -->
+      <div class="absolute flex flex-col gap-[6px] z-[3] cursor-pointer"
+           style="top: 35px; right: 40px;">
+        <span class="block w-[28px] h-[3px] bg-[#e0e0e0]"></span>
+        <span class="block w-[28px] h-[3px] bg-[#e0e0e0]"></span>
+        <span class="block w-[28px] h-[3px] bg-[#e0e0e0]"></span>
+      </div>
+
+      <!-- caixa "O seu Lugar" com botão play dentro -->
+      <div class="absolute z-[3] bg-[#3a3a3a] flex items-center gap-4"
+           style="top: 380px; right: 0; padding: 48px 14px; width: 400px; height: auto;">
+
+        <!-- texto -->
+        <div class="flex flex-col flex-1">
+          <h2 class="text-white mb-2" style="font-size: 24px;">O seu Lugar</h2>
+          <p class="text-[#e0e0e0] leading-snug" style="font-size: 16px;">
+            Organize suas finanças, acompanhe cada centavo e veja seu dinheiro crescer.
+          </p>
+        </div>
+
+        <!-- botão play: círculo sólido laranja -->
+        <div class="flex-shrink-0 flex items-center justify-center rounded-full cursor-pointer bg-[#d98c2b] text-white"
+             style="width: 48px; height: 48px; font-size: 16px; padding-left: 3px;">
+          ▶
+        </div>
+
+      </div>
+
+      <!-- marca d'água "Neuro / Invest" -->
+      <div>
+        <h1 class="absolute text-right leading-none z-[1]"
+            style="top: 80px; right: 590px; color: #353434a4; font-size: 140px; font-weight: 90;">
+          Neuro
+        </h1>
+        <h3 class="absolute text-right leading-none z-[1]"
+            style="top: 185px; right: 550px; color: #353434a4; font-size: 160px; font-weight: 90;">
+          Invest
+        </h3>
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+
+</html>

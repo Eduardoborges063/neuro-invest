@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neuro-Vest</title>
+    <link rel="icon" type="image/png" sizes="20x60" href="./images/imagem de uma moeda.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body class="font-sans bg-[#4A4A4A] bg-cover bg-center min-h-screen overflow-hidden"
+      style="background-image: url('./images/foto fundo infinito.png');">
+
+    <main class="flex w-full min-h-screen">
+
+        <!-- lado esquerdo: título + moeda -->
+        <section class="w-1/2 bg-[#D9D9D9] flex flex-col items-center justify-start"
+                 style="padding: 5vh 4vw;">
+
+            <!-- "Neuro" com gradiente -->
+            <h1 class="neuro font-normal self-start text-center w-3/5"
+                style="font-size: clamp(48px, 9vw, 140px); margin-left: 1.5vw;">
+                Neuro
+            </h1>
+
+            <!-- "Vest" com gradiente e deslocado para direita -->
+            <h1 class="vest font-normal w-full max-w-[1000px]"
+                style="font-size: clamp(48px, 9vw, 140px); margin-top: -0.5vh; margin-bottom: 2vh; position: relative; left: 18vw;">
+                Vest
+            </h1>
+
+            <!-- moeda -->
+            <img src="./images/imagem de uma moeda.png"
+                 alt="Logo do site, uma moeda dourada"
+                 class="w-[70%] max-w-[800px] h-auto"
+                 style="margin-top: 8vh;">
+
+        </section>
+
+        <!-- lado direito: caixa de login -->
+        <section class="w-1/2 flex justify-center items-center"
+                 style="padding: 4vh 4vw;">
+
+            <div class="bg-[#D9D9D9] rounded-[30px] flex flex-col justify-start"
+                 style="width: clamp(280px, 28vw, 520px); min-height: 70vh; padding: 5vh 3vw;">
+
+                <!-- bem vindo -->
+                <div class="flex flex-col items-center text-black">
+
+                    <img src="./images/imagem de uma moeda.png"
+                         alt="Logo pequena do site, uma moeda dourada"
+                         class="w-1/4 max-w-[90px] h-auto object-contain self-start"
+                         style="margin-bottom: 2vh;">
+
+                    <p class="text-[#313131ee] text-center"
+                       style="font-size: clamp(28px, 5vw, 56px); margin-bottom: 3vh;">
+                        Bem vindo
+                    </p>
+
+                </div>
+
+                <!-- inputs e botão -->
+                <div class="flex flex-col items-center w-full"
+                     style="gap: 3vh;">
+
+                    <input type="text"
+                           placeholder="Nome:"
+                           class="w-[90%] bg-white rounded-full outline-none border-none px-[1.5vw] input-login"
+                           style="height: clamp(48px, 7vh, 70px); font-size: clamp(16px, 2vw, 20px);">
+
+                    <input type="password"
+                           placeholder="Senha:"
+                           class="w-[90%] bg-white rounded-full outline-none border-none px-[1.5vw] input-login"
+                           style="height: clamp(48px, 7vh, 70px); font-size: clamp(16px, 2vw, 20px);">
+
+                    <a href="./pages/TelaPrincipal.html"
+                       class="flex justify-center items-center text-center no-underline bg-white text-black rounded-full w-[60%] max-w-[260px] transition-all duration-500 hover:bg-[#34cf0df5] hover:text-white botao-continuar"
+                       style="font-size: clamp(18px, 2.5vw, 26px); height: clamp(45px, 6vh, 60px); margin-top: 1vh;">
+                        Continuar
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
